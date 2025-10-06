@@ -1,0 +1,25 @@
+/* Conservez ces lignes de css */
+
+@import url("https://web3.tim-momo.com/carre/styles.css");
+
+.back {
+  aspect-ratio: 5 / 7;
+}
+
+.carte {
+  aspect-ratio: 5 / 7;
+}
+
+.bg-danger {
+  background-color:255, 0, 0 !important;
+}
+
+.text-info {
+  color:255, 0, 0 !important;
+}
+
+.flip {
+  -ms-transform-origin-y:50%;
+  display:grid;
+  grid-template-columns:repeat(3 1fr);
+}
